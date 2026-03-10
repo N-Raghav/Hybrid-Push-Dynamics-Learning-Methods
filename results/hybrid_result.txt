@@ -1,0 +1,11 @@
+Starting Training
+Training Progress: 100%|███████████| 1000/1000 [06:26<00:00,  2.59it/s, train_loss=0.0011, val_loss=0.0011]
+
+Training completed!
+Loss curve saved to results/training_curves.png
+
+Testing on Test Set
+Test MSE Loss:      0.0032
+Position Error:     0.0112
+Angle Error (rad):  0.0409
+Full-dataset Prediction Error: 0.0011

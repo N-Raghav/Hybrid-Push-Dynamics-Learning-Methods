@@ -1,0 +1,15 @@
+Loading Data
+Loaded data shapes: x=(1000, 3), y=(1000, 3)
+Train batches: 22, Val batches: 5, Test batches: 5
+
+Starting Training
+Training Progress: 100%|███████████| 1000/1000 [00:55<00:00, 18.06it/s, train_loss=0.0048, val_loss=0.0235]
+
+Training completed!
+Loss curve saved to results/training_curves.png
+
+Testing on Test Set
+Test MSE Loss:      0.0130
+Position Error:     0.0177
+Angle Error (rad):  0.0776
+Full-dataset Prediction Error: 0.0153
